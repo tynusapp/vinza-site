@@ -45,3 +45,9 @@ O endereço antigo `https://vinza.app/catalogo/` encaminha para o novo domínio.
 
 O Google Analytics só é carregado depois do consentimento. A escolha fica salva
 localmente e pode ser revista pelo link **Preferências de cookies**.
+
+## Campanhas do catálogo Maissa
+
+Os arquivos públicos da versão na VPS e o procedimento de publicação ficam em
+[`catalogo-vps/`](catalogo-vps/README.md). As alterações são versionadas aqui antes
+da publicação no subdomínio da Maissa.
